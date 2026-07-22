@@ -1,0 +1,15 @@
+# Banco vetorial persistido (recriável com `python ingest.py`)
+chroma_db/
+
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+env/
+
+# Streamlit
+.streamlit/secrets.toml
+
+# Sistema
+.DS_Store
